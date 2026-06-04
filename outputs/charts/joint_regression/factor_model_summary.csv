@@ -1,0 +1,29 @@
+Single-Factor Regressions
+Identity,Factor,β,t-stat,p-value,R²,N
+Monetary Asset,tips_change,-0.1009,-6.67,0.0000,0.2152,275
+Reserve Asset,buyer_ratio,-0.1066,-4.34,0.0000,0.0725,275
+Currency Alt.,dxy_log_return,-1.2119,-7.14,0.0000,0.2061,275
+Commodity,etf_flow_zscore,0.0224,9.28,0.0000,0.2168,275
+Tail Risk Hedge,em_aaa_spread_change,-0.0379,-3.22,0.0013,0.0493,275
+
+Five-Factor Joint Regression
+Factor,β,t-stat,p-value
+Intercept,0.0430,3.73,0.0002
+tips_change,-0.0530,-3.92,0.0001
+buyer_ratio,-0.0555,-2.96,0.0031
+dxy_log_return,-0.6864,-4.33,0.0000
+etf_flow_zscore,0.0172,8.16,0.0000
+em_aaa_spread_change,-0.0148,-1.50,0.1346
+--- model fit ---,,,
+N,275,,
+R²,0.4526,,
+Adj R²,0.4425,,
+F p-value,0.0000,,
+
+Variance Inflation Factors (VIF)
+Factor,VIF,Flag
+tips_change,1.25,OK
+buyer_ratio,1.05,OK
+dxy_log_return,1.41,OK
+etf_flow_zscore,1.10,OK
+em_aaa_spread_change,1.22,OK

@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Data cache (generated from API, can be re-fetched)
+data_cache/fred_*.parquet
+
+# Manual data (large files, not suitable for GitHub)
+# Keep the small ones, ignore large ones
+data_cache/manual/gpr.xlsx
+
+# Environment
+.env
+*.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+.cursor/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Outputs (HTML charts are generated, can be re-created)
+# But we WANT to keep them for reproducibility
+# outputs/
+
+# API keys — CRITICAL: never push these
+config_local.py
+
+# Jupyter
+*.ipynb_checkpoints
+
+# yfinance cache
+data_cache/yf_*.parquet
+
+# Debug scripts
+debug_*.py

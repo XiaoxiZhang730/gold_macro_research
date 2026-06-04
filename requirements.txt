@@ -1,0 +1,21 @@
+# Gold Macro Research Platform
+# Python 3.11+
+
+# Data & modeling
+pandas>=2.0.0
+numpy>=1.24.0
+statsmodels>=0.14.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+
+# Visualization
+plotly>=5.18.0
+kaleido>=0.2.0
+
+# Dashboard
+streamlit>=1.28.0
+
+# Data sourcing
+yfinance>=0.2.0
+fredapi>=0.5.0
+openpyxl>=3.1.0

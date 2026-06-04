@@ -1,0 +1,5 @@
+Factor,β,t-stat,p-value,R²,N,Significant (5%)
+tips_change (Δ real yield),-0.0965,-8.2974,0.000000,0.2002,277,Yes
+breakeven_change (Δ breakeven inflation),0.0423,2.4841,0.013584,0.0219,277,Yes
+m2_growth (M2 log growth),0.8998,1.9332,0.054233,0.0134,277,No
+fed_funds_change (Δ fed funds rate),-0.0088,-0.5125,0.608746,0.0010,277,No

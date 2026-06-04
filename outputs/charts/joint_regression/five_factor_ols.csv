@@ -1,0 +1,16 @@
+Variable,Coefficient,Std Error (HAC),t-stat,p-value,95% CI Lower,95% CI Upper,Significant?
+Intercept,0.013755,0.002473,5.5626,2.65765e-08,0.008908,0.018601,Yes
+tips_change,-0.051717,0.013201,-3.9176,8.94212e-05,-0.077591,-0.025844,Yes
+global_direction,-0.007022,0.002699,-2.6016,0.0092786,-0.012312,-0.001732,Yes
+dxy_log_return,-0.592054,0.136910,-4.3244,1.5294e-05,-0.860393,-0.323716,Yes
+etf_flow_zscore,0.017523,0.001964,8.9227,4.55216e-19,0.013674,0.021372,Yes
+em_aaa_spread_change,-0.018626,0.007530,-2.4736,0.0133762,-0.033384,-0.003868,Yes
+N,275,—,—,—,—,—,—
+R²,0.448088,—,—,—,—,—,—
+Adj R²,0.437830,—,—,—,—,—,—
+F-statistic,34.9799,—,—,—,—,—,—
+F p-value,1.65185e-27,—,—,—,—,—,—
+Sample period,2003-04-30 to 2026-02-28,—,—,—,—,—,—
+Note,"Note: global_direction is a regime-level indicator (+1 when >50% of 162 central banks are net buyers in month t, -1 when <50%, 0 at the threshold).",—,—,—,—,—,—
+,"Its coefficient reflects the average return differential between central-bank-net-buying regimes and net-selling regimes, not a monthly predictive signal.",—,—,—,—,—,—
+,See outputs/charts/reserve_asset/global_direction_three_versions.html for the three-specification comparison that establishes this interpretation.,—,—,—,—,—,—
